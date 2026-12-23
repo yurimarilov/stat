@@ -1,0 +1,5 @@
+users.json
+sessions.json
+places.json
+__pycache__/
+*.pyc
